@@ -29,6 +29,7 @@ export default [
     'out/**',
     'build/**',
     'next-env.d.ts',
+    'jest.setup.js',
   ]),
 
   /* --- Overrides --- */
