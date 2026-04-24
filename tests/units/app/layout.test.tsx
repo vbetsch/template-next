@@ -1,9 +1,13 @@
 import { render, screen } from '@testing-library/react';
 import RootLayout from '@/app/layout';
 
+type Font = {
+  variable: string;
+};
+
 jest.mock('next/font/google', () => ({
-  Geist: () => ({ variable: '--font-geist-sans' }),
-  Geist_Mono: () => ({ variable: '--font-geist-mono' }),
+  Geist: (): Font => ({ variable: '--font-geist-sans' }),
+  Geist_Mono: (): Font => ({ variable: '--font-geist-mono' }),
 }));
 
 describe('RootLayout', () => {
