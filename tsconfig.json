@@ -1,9 +1,5 @@
 {
-  "exclude": [
-    "**/node_modules/**",
-    "**/dist/**",
-    "**/coverage/**"
-  ],
+  "exclude": ["**/node_modules/**", "**/dist/**", "**/coverage/**"],
   "extends": [
     "@vbetsch/config-tsconfig/base",
     "@vbetsch/config-tsconfig/strict",
@@ -13,16 +9,10 @@
   "compilerOptions": {
     "allowJs": true,
     "baseUrl": ".",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
+    "lib": ["dom", "dom.iterable", "esnext"],
     "module": "esnext",
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     },
     "plugins": [
       {
