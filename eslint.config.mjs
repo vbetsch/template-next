@@ -1,17 +1,15 @@
 import baseVbetsch from '@vbetsch/config-eslint/base';
-import jsxVbetsch from '@vbetsch/config-eslint/jsx';
 import namingVbetsch from '@vbetsch/config-eslint/naming';
 import prettierVbetsch from '@vbetsch/config-eslint/prettier';
 import strictVbetsch from '@vbetsch/config-eslint/strict';
-import { defineConfig, globalIgnores } from 'eslint/config';
+import { globalIgnores } from 'eslint/config';
 import nextVitals from 'eslint-config-next/core-web-vitals';
 import nextTs from 'eslint-config-next/typescript';
 
-const eslintConfig = defineConfig([
+export default [
   ...baseVbetsch,
-  ...strictVbetsch,
-  ...namingVbetsch,
-  ...jsxVbetsch,
+  strictVbetsch,
+  namingVbetsch,
   ...prettierVbetsch,
 
   {
@@ -46,6 +44,4 @@ const eslintConfig = defineConfig([
   //     },
   //   },
   // }
-]);
-
-export default eslintConfig;
+];
