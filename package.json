@@ -1,18 +1,11 @@
 {
-  "name": "template-next",
-  "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
+  "author": "vbetsch",
   "dependencies": {
     "next": "16.2.4",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
+  "description": "Next repository template for my next projects",
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^19",
@@ -24,5 +17,17 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
     "typescript": "^5"
-  }
+  },
+  "engines": {
+    "node": "24.14.1"
+  },
+  "name": "template-next",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "lint": "eslint",
+    "start:dev": "next dev",
+    "start:prod": "next start"
+  },
+  "version": "1.0.0"
 }
