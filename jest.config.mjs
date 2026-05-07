@@ -13,7 +13,6 @@ const customJestConfig = {
   ...domVbetsch,
   ...strictVbetsch,
 
-  setupFilesAfterEnv: ['@testing-library/jest-dom'],
   moduleNameMapper: {
     '^.+\\.(css|sass|scss)$': 'identity-obj-proxy',
     '^@/(.*)$': '<rootDir>/src/$1',
