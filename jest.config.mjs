@@ -14,7 +14,6 @@ const customJestConfig = {
   ...strictVbetsch,
 
   moduleNameMapper: {
-    '^.+\\.(css|sass|scss)$': 'identity-obj-proxy',
     '^@/(.*)$': '<rootDir>/src/$1',
   },
 };
