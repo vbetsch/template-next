@@ -1,6 +1,6 @@
 import styles from './page.module.css';
 import type { ReactElement } from 'react';
-import HelloWorld from '@/projects/ui/components/HelloWorld';
+import HelloWorld from '@components/HelloWorld';
 
 export default function Home(): ReactElement {
   return (

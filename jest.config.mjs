@@ -15,6 +15,8 @@ const customJestConfig = {
 
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
+    '^@components/(.*)$': '<rootDir>/src/projects/ui/components/$1',
+    '^@dto/(.*)$': '<rootDir>/src/lib/dto/$1',
   },
 };
 
