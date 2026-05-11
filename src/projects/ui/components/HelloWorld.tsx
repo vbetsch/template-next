@@ -11,7 +11,7 @@ export default async function HelloWorld(props: HelloWorldProps): Promise<JSX.El
 
   return (
     <div>
-      {props.name} foo is {data.foo}
+      {props.name} foo is {data.foo} (from /api/hello)
     </div>
   );
 }
