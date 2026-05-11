@@ -38,11 +38,13 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ## Testing
 
 ```bash
-npm run start:dev        # Check development execution
-npm run format           # Format code
-npm run test:cov         # Run tests
-npm run check:tsc        # Type-check
-npm run lint:strict      # Lint code
-npm run build            # Run production build
-npm run start:prod       # Check production execution
+npm run start:dev                       # Check development execution
+> curl http://localhost:3000/api/hello  # Run hello world endpoint
+npm run format                          # Format code
+npm run test:cov                        # Run tests
+npm run check:tsc                       # Type-check
+npm run lint:strict                     # Lint code
+npm run build                           # Run production build
+npm run start:prod                      # Check production execution
+> curl http://localhost:3000/api/hello  # Run hello world endpoint
 ```
