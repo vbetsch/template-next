@@ -1,6 +1,6 @@
 type RequestServiceOutputType<Data> = Data;
 
-export abstract class RequestService {
+export class RequestService {
   protected _errorMessage: string = 'Unexpected error';
 
   protected async _fetch(url: string, options: RequestInit): Promise<Response> {
