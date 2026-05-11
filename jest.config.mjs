@@ -3,6 +3,8 @@ import domVbetsch from '@vbetsch/config-jest/dom';
 import strictVbetsch from '@vbetsch/config-jest/strict';
 import nextJest from 'next/jest.js';
 
+const globalCoverageThreshold = 90;
+
 const createJestConfig = nextJest({
   dir: './',
 });
@@ -12,6 +14,15 @@ const customJestConfig = {
   ...baseVbetsch,
   ...domVbetsch,
   ...strictVbetsch,
+
+  coverageThreshold: {
+    global: {
+      branches: globalCoverageThreshold,
+      functions: globalCoverageThreshold,
+      lines: globalCoverageThreshold,
+      statements: globalCoverageThreshold,
+    },
+  },
 
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
