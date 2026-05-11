@@ -5,7 +5,7 @@ import HelloWorld from '@/projects/ui/components/HelloWorld';
 export default function Home(): ReactElement {
   return (
     <div className={styles.page}>
-      <HelloWorld />
+      <HelloWorld name={'Hello world !'} />
     </div>
   );
 }

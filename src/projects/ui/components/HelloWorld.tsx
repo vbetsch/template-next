@@ -1,5 +1,9 @@
 import type { JSX } from 'react';
 
-export default function HelloWorld(): JSX.Element {
-  return <div>Hello World!</div>;
+type HelloWorldProps = {
+  name: string;
+};
+
+export default function HelloWorld(props: HelloWorldProps): JSX.Element {
+  return <div>{props.name}</div>;
 }
