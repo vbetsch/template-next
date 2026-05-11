@@ -18,7 +18,8 @@ describe('API Route: GET /hello', () => {
   it('should return the data from HelloWorldService with a 200 status', async () => {
     const response = await GET();
 
-    expect(response.status).toBe(200);
+    const STATUS_OK: number = 200;
+    expect(response.status).toBe(STATUS_OK);
     const json = await response.json();
     expect(json).toEqual(mockData);
   });

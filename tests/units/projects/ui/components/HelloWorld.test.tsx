@@ -11,7 +11,7 @@ describe('HelloWorld Component', () => {
   it('renders correctly with data from the service', async () => {
     (global.fetch as jest.Mock).mockResolvedValue({
       ok: true,
-      json: async () => ({ foo: 'bar' }) as any,
+      json: async () => await { foo: 'bar' },
     });
 
     const jsx = await HelloWorld({ name: 'Hello' });
@@ -29,7 +29,7 @@ describe('HelloWorld Component', () => {
   it('throws an error if the service fails', async () => {
     (global.fetch as jest.Mock).mockResolvedValue({
       ok: false,
-      json: async () => ({ error: 'Not Found' }),
+      json: async () => await { error: 'Not Found' },
       status: 404,
     });
 

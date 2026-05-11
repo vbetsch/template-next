@@ -1,8 +1,8 @@
 import { RequestService } from '@/lib/services/request.service';
 
 class TestRequestService extends RequestService {
-  public async callFetch(url: string, options: RequestInit) {
-    return this._fetch(url, options);
+  public async callFetch(url: string, options: RequestInit): Promise<Response> {
+    return await this._fetch(url, options);
   }
 }
 
@@ -22,7 +22,7 @@ describe('RequestService', () => {
     it('should call GET request', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: true,
-        json: async () => ({ success: true }),
+        json: async () => await { success: true },
       });
       const res = await service.get('/test');
       expect(res).toEqual({ success: true });
@@ -35,7 +35,7 @@ describe('RequestService', () => {
     it('should call POST request with body', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: true,
-        json: async () => ({ id: 1 }),
+        json: async () => await { id: 1 },
       });
       await service.post('/test', { name: 'foo' });
       expect(global.fetch).toHaveBeenCalledWith(
@@ -50,7 +50,7 @@ describe('RequestService', () => {
     it('should call PUT request with body', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: true,
-        json: async () => ({ updated: true }),
+        json: async () => await { updated: true },
       });
       await service.put('/test', { id: 1 });
       expect(global.fetch).toHaveBeenCalledWith(
@@ -62,7 +62,7 @@ describe('RequestService', () => {
     it('should call DELETE request', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: true,
-        json: async () => ({ deleted: true }),
+        json: async () => await { deleted: true },
       });
       await service.delete('/test');
       expect(global.fetch).toHaveBeenCalledWith(
@@ -76,7 +76,7 @@ describe('RequestService', () => {
     it('should handle error with JSON response (error field)', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: false,
-        json: async () => ({ error: 'Custom API Error' }),
+        json: async () => await { error: 'Custom API Error' },
       });
 
       await expect(service.get('/fail')).rejects.toThrow('Custom API Error');
@@ -85,8 +85,8 @@ describe('RequestService', () => {
     it('should handle error with plain text response (catch block)', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: false,
-        json: () => Promise.reject('Not JSON'), // Force le passage dans le catch
-        text: async () => 'Server Error Text',
+        json: () => Promise.reject('Not JSON'),
+        text: async () => await 'Server Error Text',
       });
 
       await expect(service.get('/fail')).rejects.toThrow('Server Error Text');
@@ -95,7 +95,7 @@ describe('RequestService', () => {
     it('should use default error message if JSON has no error field', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: false,
-        json: async () => ({}), // Pas de champ .error
+        json: async () => await {},
       });
 
       await expect(service.get('/fail')).rejects.toThrow('Unexpected error');
@@ -106,7 +106,7 @@ describe('RequestService', () => {
     it('should merge custom headers with default JSON header', async () => {
       (global.fetch as jest.Mock).mockResolvedValue({
         ok: true,
-        json: async () => ({}),
+        json: async () => await {},
       });
 
       await service.callFetch('/url', { headers: { Authorization: 'Bearer 123' } });
