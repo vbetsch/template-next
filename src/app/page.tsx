@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic';
+
 import styles from './page.module.css';
 import type { ReactElement } from 'react';
 import HelloWorld from '@components/HelloWorld';
