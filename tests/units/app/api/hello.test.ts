@@ -1,8 +1,8 @@
 /** @jest-environment node */
-import { HelloWorldService } from '@/projects/api/hello-world.service';
-import { GET } from '@/app/api/hello/route';
+import { HelloWorldService } from 'src/projects/api/hello-world.service';
+import { GET } from 'src/app/api/hello/route';
 
-jest.mock('@/projects/api/hello-world.service');
+jest.mock('src/projects/api/hello-world.service');
 
 describe('API Route: GET /hello', () => {
   const mockData = { foo: 'bar' };
