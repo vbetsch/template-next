@@ -1,8 +1,5 @@
 import { NextResponse } from 'next/server';
-
-type HelloWorldDataDto = {
-  foo: string;
-};
+import type { HelloWorldDataDto } from '@/lib/dto/hello-world.data.dto';
 
 export function GET(): NextResponse<HelloWorldDataDto> {
   return NextResponse.json({
