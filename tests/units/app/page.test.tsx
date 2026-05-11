@@ -3,9 +3,9 @@ import { render, screen } from '@testing-library/react';
 
 describe('Home Page', () => {
   it('renders the hello world message', () => {
-    render(<Home />);
+    render(Home());
 
-    const element = screen.getByText(/hello world/i);
-    expect(element).toBeInTheDocument();
+    const message = screen.getByText(/hello world ! foo is bar \(from \/api\/hello\)/i);
+    expect(message).toBeInTheDocument();
   });
 });
