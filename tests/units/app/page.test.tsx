@@ -1,4 +1,4 @@
-import Home from '@/app/page';
+import Home, { dynamic } from '@/app/page';
 import { render, screen } from '@testing-library/react';
 import type { JSX } from 'react';
 
@@ -9,6 +9,9 @@ jest.mock('@components/HelloWorld', () => {
 });
 
 describe('Home Page', () => {
+  it('should be force-dynamic', () => {
+    expect(dynamic).toBe('force-dynamic');
+  });
   it('renders the hello world message', async () => {
     render(await Home());
 
