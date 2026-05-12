@@ -23,6 +23,7 @@ This repository is pre-configured. To start a new project:
    * UI logic is in [ui](src/projects/ui)
    * Styles are in [app](src/app)
    * Communication between [projects](src/projects) is in [lib](src/lib)
+   * Don't forget to update the [tests](tests) !
 
 ## 🚥 Development Workflow
 
