@@ -9,6 +9,20 @@ Dependabot configuration and automated CI.
 
 The recommended Node version is [lts/krypton -> v24.14.1](https://nodejs.org/en/blog/release/v24.14.1).
 
+## 🚀 How to Use as a Template
+
+This repository is pre-configured. To start a new project:
+
+1. **Clone** this repository.
+2. **Replace** the [default icon](public/next.svg) by yours.
+3. **Configure** your environment (environment files, configurations files)
+4. **Run** `npm install` command.
+5. **Complete** the project :
+   * Routes and endpoints are in [app](src/app)
+   * Backend is in [api](src/projects/api)
+   * UI logic is in [ui](src/projects/ui)
+   * Styles are in [app](src/app)
+   * Communication between [projects](src/projects) is in [lib](src/lib)
 
 ## 🚥 Development Workflow
 
