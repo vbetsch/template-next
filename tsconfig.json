@@ -1,26 +1,28 @@
 {
+  "exclude": ["**/node_modules/**", "**/dist/**", "**/coverage/**"],
+  "extends": [
+    "@vbetsch/config-tsconfig/base",
+    "@vbetsch/config-tsconfig/strict",
+    "@vbetsch/config-tsconfig/jsx"
+  ],
+  /* Overrides */
   "compilerOptions": {
-    "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
-    "skipLibCheck": true,
-    "strict": true,
-    "noEmit": true,
-    "esModuleInterop": true,
+    "ignoreDeprecations": "6.0",
+    "lib": ["dom", "dom.iterable", "esnext"],
     "module": "esnext",
-    "moduleResolution": "bundler",
-    "resolveJsonModule": true,
-    "isolatedModules": true,
-    "jsx": "react-jsx",
-    "incremental": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@components/*": ["./src/projects/ui/components/*"],
+      "@dto/*": ["./src/lib/dto/*"]
+    },
     "plugins": [
       {
         "name": "next"
       }
     ],
-    "paths": {
-      "@/*": ["./src/*"]
-    }
+    "target": "ES2017",
+    "types": ["@testing-library/jest-dom"]
   },
   "include": [
     "next-env.d.ts",
@@ -29,6 +31,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
-  "exclude": ["node_modules"]
+  ]
 }
