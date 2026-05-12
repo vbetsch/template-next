@@ -35,7 +35,6 @@
     "build": "next build",
     "check:tsc": "tsc",
     "format": "prettier --write .",
-    "help": "next --help",
     "lint": "eslint",
     "lint:strict": "eslint --max-warnings=0",
     "start:dev": "next dev",
