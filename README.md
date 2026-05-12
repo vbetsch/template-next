@@ -6,3 +6,8 @@
 
 ⚡ Modern Next.js Template: Full-stack architecture, shared TS/Lint/Jest configs,
 Dependabot configuration and automated CI.
+
+### Template links
+ * [Installation guide](INSTALL.md) 
+ * [Testing guide](TESTING.md) 
+
