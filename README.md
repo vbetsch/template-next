@@ -1,43 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Full-Stack Starter Template
 
-## Getting Started
+[![Checks](https://github.com/vbetsch/template-next/workflows/Checks/badge.svg)](https://github.com/vbetsch/template-next/actions?query=workflow%3AChecks++)
+[![Tests](https://github.com/vbetsch/template-next/workflows/Tests/badge.svg)](https://github.com/vbetsch/template-next/actions?query=workflow%3ATests++)
+[![Build](https://github.com/vbetsch/template-next/workflows/Build/badge.svg)](https://github.com/vbetsch/template-next/actions?query=workflow%3ABuild++)
 
-First, run the development server:
+⚡ Modern Next.js Template: Full-stack architecture, shared TS/Lint/Jest configs,
+Dependabot configuration and automated CI.
+
+## 🚀 Getting Started
+
+The recommended Node version
+is [lts/krypton -> v24.14.1](https://nodejs.org/en/blog/release/v24.14.1).
+
+This repository is pre-configured. To start a new project:
+
+1. **Clone** this repository.
+2. **Configure** your environment (environment files, configurations files)
+3. **Run** `npm install` command.
+4. **Complete** the project :
+
+- Routes and endpoints are in [app](src/app)
+- Backend is in [api](src/projects/api)
+- UI logic is in [ui](src/projects/ui)
+- Styles are in [app](src/app)
+- Medias files are in [public](public)
+- Communication between [projects](src/projects) is in [lib](src/lib)
+- Don't forget to update the [tests](tests) !
+
+## 🧪 Running Tests
+
+### Run tests in default mode
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm test
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## Testing
+### Run tests with coverage
 
 ```bash
+npm run test:cov
+```
+
+## 🧹 Linting & Formatting
+
+### Run linter in default mode
+
+```bash
+npm run lint
+```
+
+### Run linter in strict mode
+
+```bash
+npm run lint:strict
+```
+
+### Format the code
+
+```bash
+npm run format
+```
+
+## 🏗️ Building the Project
+
+### Build application
+
+```bash
+npm run build
+```
+
+### Check the build
+
+```bash
+npm run start:prod
+```
+
+## 🚥 Development Workflow
+
+Validate your setup by running the following commands in order:
+
+```bash
+npm clean-install                       # Update dependencies
 npm run start:dev                       # Check development execution
 npm run format                          # Format code
 npm run test:cov                        # Run tests
