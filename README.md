@@ -7,7 +7,5 @@
 ⚡ Modern Next.js Template: Full-stack architecture, shared TS/Lint/Jest configs,
 Dependabot configuration and automated CI.
 
-### Template links
- * [Installation guide](INSTALL.md) 
- * [Testing guide](TESTING.md) 
+The recommended Node version is [lts/krypton -> v24.14.1](https://nodejs.org/en/blog/release/v24.14.1).
 
