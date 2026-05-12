@@ -8,7 +8,6 @@
   /* Overrides */
   "compilerOptions": {
     "allowJs": true,
-    "baseUrl": ".",
     "ignoreDeprecations": "6.0",
     "lib": ["dom", "dom.iterable", "esnext"],
     "module": "esnext",
