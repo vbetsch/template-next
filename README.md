@@ -19,13 +19,13 @@ This repository is pre-configured. To start a new project:
 3. **Run** `npm install` command.
 4. **Complete** the project :
 
-* Routes and endpoints are in [app](src/app)
-* Backend is in [api](src/projects/api)
-* UI logic is in [ui](src/projects/ui)
-* Styles are in [app](src/app)
-* Medias files are in [public](public)
-* Communication between [projects](src/projects) is in [lib](src/lib)
-* Don't forget to update the [tests](tests) !
+- Routes and endpoints are in [app](src/app)
+- Backend is in [api](src/projects/api)
+- UI logic is in [ui](src/projects/ui)
+- Styles are in [app](src/app)
+- Medias files are in [public](public)
+- Communication between [projects](src/projects) is in [lib](src/lib)
+- Don't forget to update the [tests](tests) !
 
 ## 🧪 Running Tests
 
