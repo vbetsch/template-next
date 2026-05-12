@@ -10,7 +10,7 @@ Dependabot configuration and automated CI.
 The recommended Node version
 is [lts/krypton -> v24.14.1](https://nodejs.org/en/blog/release/v24.14.1).
 
-## 🚀 How to Use as a Template
+## 🚀 Getting Started
 
 This repository is pre-configured. To start a new project:
 
